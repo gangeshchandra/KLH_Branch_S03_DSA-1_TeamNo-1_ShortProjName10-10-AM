@@ -1,4 +1,4 @@
-# KLH_Branch_S03_DSA-1_TeamNo_ShortProjName10-10-AM
+# KLH_Branch_S03_DSA-1_TeamNo-1_ShortProjName10-10-AM
 
 COURSE: DATA STRUCTURES AND ALGORITHMS – 1 (26SC1203E)
 A.Y. 2026 – 2027                                        					SEM: TERM-II
